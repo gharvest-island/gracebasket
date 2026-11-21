@@ -1,0 +1,227 @@
+﻿Grace Basket 2026 Landing Page Second review Feedback
+Notes: 
+Red text are instructions
+Blue text are to be deleted
+Black text are to be included
+
+
+Below are edits that still need to be actioned on the landing page:
+
+
+SECTION 2
+* Please allow all three mandates to appear in this section of the page (pictured below, to the right), where the mandates are first mentioned. 
+  
+
+
+
+1. Please replace “Our Mandate: Share the Love of Christ” with “For most of us, Christmas is laughter, a full table, and family. Join us in bringing the good cheer of the season to more families.”
+2. Please replace the text “Grace Basket shares Christmas food hampers with families, putting Christ’s call to love our neighbours into action” with the following:
+      * Fulfil Christ’s Mandate: Share the love that our Saviour has shown to us. He has given us this mandate in the two commandments above all – Love God and Love your neighbour. Your donation to Grace Basket 2026 brings His word to action.
+
+
+      * Help more Families: Christ calls us to care for His brethren, and throughout His ministry, He made sure the people were fed. Help us carry His ministry forward in this season by giving to Grace Basket 2026.
+
+
+      * Inherit His Promises: God never forgets your labour of love. Every food basket shared is love shown in His name. Bring hope to families, serve diligently, and inherit God’s promises. Join us in faith by donating to Grace Basket 2026. 
+
+
+   * The new text in number 2 above should be formatted as shown below
+   *   
+
+   * The image below is how the section looked before the first revision. Please restore the two stats that are circled in RED (this includes the numbers and the short text under them). Also retain their formatting - we like how the numbers are bolded and the text in small print.
+  
+  
+  
+
+
+
+SECTION 3
+  
+
+   * Please replace “God never forgets your labour of love” in the image above with “God never forgets your labour of love. Every food basket shared is love shown in His name. Bring hope to families, serve diligently, and inherit God’s promises.”
+
+
+SECTION 4
+   * We like that information about the donation categories takes people to a sub-page, but please make it one single sub-page for all 4 categories
+        I.e replace all of the subsections captured within the RED RECTANGLE below with one subsection that reads: “Choose how you’d like to give: sponsor a single food basket, feed five or ten families, or become a Community Outreach Partner by sponsoring 20 or more hampers.”  
+   * This text can then lead to ONE sub-page that hosts information about all 4 categories.  
+  
+
+
+
+
+
+
+
+FOOD BASKET sub-page 
+All food basket packages will now be on a single page
+   *    * Every hamper kit contains the same thing. However, the description on each page makes it appear as if the content when you gift 5 families is different to when you gift 1 family
+Feeding one family (Keep the text below for one family for now; delete “Full transparency with distribution photos and video reports provided”)
+  
+
+Feeding five families (keep only “5 Full Food Hampers for 5 Distinct Households” and delete the remaining bullet points that are crossed out below. Also delete “full transparency with distribution photos and video reports provided”
+  
+  
+
+Feeding 10 families (replace “10 Abundant Christmas Hampers Delivered” with “10 Abundant Christmas Hampers Given” and delete the remaining bullet points that are crossed out below. Also delete “full transparency with distribution photos and video reports provided”
+
+
+  
+  
+
+
+
+
+
+Community partner (Replace “20+ Coordinated Family Food Deliveries” with “20 Food Baskets or More”. Delete “full transparency with distribution photos and video reports provided”
+
+
+  
+  
+
+
+
+
+
+
+
+Further Revision
+SECTION 2
+   * Please increase the space between the subheading and the yellow “sponsor a food basket” button. I have used the green arrow to indicate where.
+  
+  
+
+SECTION 3
+   * Please replace “Choose how you’d like to give: sponsor a single food basket, feed five or ten families, or become a Community Outreach partner by sponsoring 20 or more hampers” with “What’s in a Family Basket?”
+  
+
+
+
+   * Please use the previous layout in the image below for section 3, but do not add the button function. Only the “What’s in a family basket” would be a BUTTON that opens to the SUB-PAGE. Please use the image below as a guide: 
+  
+  
+
+
+
+   * Please replace “1 Food Basket” with “Feed 1 Family”; replace “5 Food Baskets” with “Feed 5 Families; replace “10 Food Baskets” with “Feed 10 Families” in section 3 above.
+FOOD BASKET sub-page
+   * Please replace “Every family receives the same standard Grace Basket Christmas food hamper. Choose a sponsorship option below.” with  “Sponsor one food basket, feed five or ten families, or become a Community Outreach partner by sponsoring 20 or more hampers. Learn where your donation goes below.”
+   *      * Please revert to the Initial layout for the sub-page, as it was before the revision. This time, use only one sub-page that details what one food basket contains. You can use the screenshots I have merged in a similar order. If you still have the old version, feel free to use it, and update the copy with the feedback above.
+
+
+  
+
+
+
+
+
+REVISIONS (27th October 2026)
+Please add the account details to the sub-page as shown in the image below.  You can format it to look better. We would simply like the account details to fill that space.
+Please delete ‘s’ from Contents in the sub-page subheading “Food Basket Contents”
+Please replace following:
+      * “10kg Premium Parboiled Rice” with “2kg Premium Parboiled Rice”
+      * “5L Vegetable Cooking Oil” with “1L Vegetable Cooking Oil”
+      * “Seasoning Spice, Tomatoes & Salt” with “Seasoning, Tomato paste & Salt”
+      * “Bean & Legumes Family Pack” with “2kg Beans & Garri each”
+      * “Festive Chicken / Turkey portion” with “2pcs of Spaghetti”
+  
+  
+  
+
+Please delete the ‘how your donation helps’ section from the pop up. The unwanted section has been shaded below.
+Please replace:
+      *  “1018923481” with “1309155927”
+      * “Grace Basket Project Outreach” with “Global Harvest Church Island”
+      * “Zenith Bank PLC” with “Providus Unity Bank”
+  
+  
+
+Please delete “100% Direct impact on Feeding” and replace “2,850+” with “550” in the section below. Make the 550 centralised and slightly larger, since it will be the only number there.
+  
+  
+  
+
+Please delete “1 family fed”, “5 families fed”, “10 families fed” and “major Partner” from the section below. I’ve circled the text that we would like you to delete with blue rings.
+  
+  
+  
+  
+  
+
+FINAL REVISION (30th October 2026)
+Please replace the image on the “What’s in a family basket” page with the linked image: [a]Food_Basket_Final_Image
+  
+
+Please replace the circled part of the section below with the account details. The length of the container for the account information should not be longer than the list of the basket items to the left; this would help get rid of the white space in the bottom left corner.  
+  
+
+Please delete the sub-page section below (since we now have the account details side by side with the food basket content:
+  
+
+
+
+Please replace “2kg Beans & Garri” with “2kg Beans”
+And add “2kg Garri” to the list as a separate item
+  
+ 
+Finally, please add “100% direct impact on getting food to families” to the indicated space (please keep the same formatting as the ‘550 families fed to date’ – 100% in heading font and the rest of the sentence in small text body font)
+  
+  
+
+
+
+
+
+FORMATTING (2nd November 2026)
+Please delete the space indicated by the green drawing [b]between the numbers and "How your Donation Helps" 
+  
+  
+  
+
+
+
+After deleting the space, the section should resemble the image below:
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Finally, please replace [c]“2kg Premium Parboiled Rice” with “4kg Premium Parboiled Rice”
+                Replace “2kg Beans” with “1kg Beans”
+
+
+  
+  
+  
+
+
+
+[a]@kelechieze2000@gmail.com 
+Please address this comment. Food_Basket_Final_Page is an active link to new image. 
+
+
+
+
+link: https://drive.google.com/file/d/1cQzH3zlXX1hA_Jb2igIqe8Pyv9nN__xZ/view?usp=drive_link
+_Assigned to kelechieze2000@gmail.com_
+[b]@kelechieze2000@gmail.com 
+Please reduce the space as indicated (Delete only the shaded area). Please reduce the space for mobile viewing as well.
+_Assigned to kelechieze2000@gmail.com_
+[c]@kelechieze2000@gmail.com 
+Please note that it is now 4kg of Rice and 1kg of Beans.
+Thank you. 🙂
+_Assigned to kelechieze2000@gmail.com_
