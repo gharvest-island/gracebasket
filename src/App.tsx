@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { AboutSection } from './components/AboutSection';
@@ -8,10 +8,31 @@ import { Footer } from './components/Footer';
 import { Modal } from './components/Modals';
 import { CustomCursor } from './components/CustomCursor';
 import { ProgressSection } from './components/ProgressSection';
+import { AdminTrackerView } from './components/AdminTrackerView';
+
+const isAdminRoute = () => {
+  if (typeof window === 'undefined') return false;
+  const path = window.location.pathname.toLowerCase().replace(/\/$/, '');
+  const hash = window.location.hash.toLowerCase();
+  return path === '/admin' || path === '/tracker-admin' || hash === '#admin';
+};
 
 export default function App() {
+  const [isAdmin, setIsAdmin] = useState<boolean>(isAdminRoute);
   const [currentTab, setCurrentTab] = useState<string>('home');
   const [showDonationPackages, setShowDonationPackages] = useState(false);
+
+  useEffect(() => {
+    const handleLocationChange = () => {
+      setIsAdmin(isAdminRoute());
+    };
+    window.addEventListener('popstate', handleLocationChange);
+    window.addEventListener('hashchange', handleLocationChange);
+    return () => {
+      window.removeEventListener('popstate', handleLocationChange);
+      window.removeEventListener('hashchange', handleLocationChange);
+    };
+  }, []);
 
   // Payment details are shown in a modal rather than on the page.
   const [modalOpen, setModalOpen] = useState(false);
@@ -37,6 +58,22 @@ export default function App() {
       document.getElementById('donation-tiers')?.scrollIntoView({ behavior: 'smooth' });
     }
   };
+
+  // If visiting the hidden admin endpoint (/admin or #admin)
+  if (isAdmin) {
+    return (
+      <div className="min-h-screen bg-[#0B192C] text-white font-sans antialiased">
+        <CustomCursor />
+        <AdminTrackerView
+          onBackToHome={() => {
+            window.history.pushState(null, '', '/');
+            setIsAdmin(false);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          }}
+        />
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-screen bg-white text-[#0B192C] relative selection:bg-[#D4AF37] selection:text-[#0B192C] font-sans antialiased overflow-x-clip">
