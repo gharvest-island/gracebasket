@@ -136,11 +136,40 @@ export const ProgressSection: React.FC = () => {
             aria-label="Fundraising progress"
           >
             <motion.div
-              className="h-full rounded-full bg-gradient-to-r from-[#b8962e] via-[#D4AF37] to-[#f0d978] shadow-[0_0_14px_rgba(212,175,55,0.55)]"
+              className="relative h-full rounded-full bg-gradient-to-r from-[#b8962e] via-[#D4AF37] to-[#f0d978] shadow-[0_0_14px_rgba(212,175,55,0.55)]"
               initial={{ width: 0 }}
               animate={{ width: inView ? `${percent}%` : 0 }}
               transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
-            />
+            >
+              {percent > 0 && (
+                <span
+                  className="absolute right-0 top-1/2 h-4 w-4 -translate-y-1/2 translate-x-[2px] sm:h-5 sm:w-5"
+                  aria-hidden="true"
+                >
+                  <motion.span
+                    className="absolute inset-0 rounded-full bg-[#f0d978]/55"
+                    animate={{ scale: [1, 2.1, 2.1], opacity: [0.45, 0, 0] }}
+                    transition={{
+                      duration: 1.8,
+                      repeat: Infinity,
+                      times: [0, 0.65, 1],
+                      ease: 'easeOut',
+                    }}
+                  />
+                  <motion.span
+                    className="absolute inset-0 rounded-full bg-[#f0d978]/70"
+                    animate={{ scale: [1, 1.55, 1], opacity: [0.7, 0.25, 0.7] }}
+                    transition={{
+                      duration: 1.8,
+                      repeat: Infinity,
+                      times: [0, 0.5, 1],
+                      ease: 'easeInOut',
+                    }}
+                  />
+                  <span className="absolute inset-[2px] rounded-full border border-[#fff7c2]/70 bg-[#D4AF37] shadow-[0_0_8px_rgba(212,175,55,0.45)] sm:inset-[2.5px]" />
+                </span>
+              )}
+            </motion.div>
           </div>
 
           <div className="mt-3 flex items-center justify-between gap-3 text-xs sm:text-sm">
