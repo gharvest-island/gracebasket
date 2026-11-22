@@ -10,6 +10,15 @@ export interface DonationTier {
   basketContents: string[];
 }
 
+export interface CampaignData {
+  /** Total fundraising target in naira. */
+  fundraisingTarget: number;
+  /** Total amount contributed so far in naira. */
+  amountContributed: number;
+  /** Cost of one Grace Basket in naira. */
+  costPerBasket: number;
+}
+
 export interface BankAccountDetails {
   bankName: string;
   accountName: string;
