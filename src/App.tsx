@@ -7,6 +7,7 @@ import { ServiceDetailView } from './components/ServiceDetailView';
 import { Footer } from './components/Footer';
 import { Modal } from './components/Modals';
 import { CustomCursor } from './components/CustomCursor';
+import { ProgressSection } from './components/ProgressSection';
 
 export default function App() {
   const [currentTab, setCurrentTab] = useState<string>('home');
@@ -63,6 +64,9 @@ export default function App() {
             onDonateClick={() => openAccountDetailsModal('Sponsor a Food Basket for Christmas 2026', '₦30,000')}
             onViewAccountDetails={() => openAccountDetailsModal('Payment Details')}
           />
+
+          {/* Live fundraising progress tracker (values managed in Firebase) */}
+          <ProgressSection />
 
           {/* About section: Christ's mandate and the three guiding principles */}
           <AboutSection
